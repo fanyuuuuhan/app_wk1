@@ -17,5 +17,10 @@
     "react-native": "0.81.4",
     "react-native-web": "^0.21.0"
   },
-  "private": true
+  "private": true,
+  "description": "Use [`expo-router`](https://docs.expo.dev/router/introduction/) to build native navigation using files in the `app/` directory.",
+  "devDependencies": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
 }
