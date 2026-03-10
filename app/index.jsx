@@ -7,6 +7,8 @@ export default function Page() {
     <View style={styles.container}>
       <Header/>
       <Container/>
+      <Container/>
+      <Container/>
     </View>
   );
 }
